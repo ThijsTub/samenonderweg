@@ -17,6 +17,7 @@
       --sage:      #8a9e7a;
       --dark:      #3d2e22;
       --light:     #ede4d8;
+      --sage-light: #e6ebdf;
       --white:     #ffffff;
       --font-body: 'Georgia', serif;
       --font-ui:   'Helvetica Neue', Arial, sans-serif;
@@ -57,7 +58,8 @@
     nav ul {
       list-style: none;
       display: flex;
-      gap: 1.75rem;
+      align-items: center;
+      gap: 1.4rem;
     }
 
     nav ul a {
@@ -71,6 +73,20 @@
     }
 
     nav ul a:hover { color: var(--white); }
+
+    /* Tabblad met twee regels op desktop */
+    nav ul a.two-line {
+      display: block;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    nav ul a.two-line small {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      opacity: 0.8;
+    }
 
     .nav-toggle {
       display: none;
@@ -337,6 +353,20 @@
     /* ─── Jaargroep / inschrijf-boxen ─────────────────────────────── */
     #jaargroep, #familieopstellingen-aanmelden { background: var(--bg-alt); }
 
+    /* Minder ruimte tussen de twee aanmeldboxen */
+    #jaargroep { padding-bottom: 2.5rem; }
+    #familieopstellingen-aanmelden { padding-top: 2.5rem; }
+
+    #stembevrijding { background: var(--sage-light); }
+
+    #stembevrijding .sub-heading {
+      font-size: 1.5rem;
+      font-weight: normal;
+      color: var(--brown);
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+
     .jaargroep-box {
       background: var(--brown);
       color: var(--light);
@@ -480,6 +510,8 @@
       box-shadow: 0 2px 16px rgba(60,40,20,0.07);
     }
 
+    .contact-card.wide { grid-column: 1 / -1; }
+
     .contact-card .label {
       font-family: var(--font-ui);
       font-size: 0.78rem;
@@ -539,6 +571,10 @@
       .contact-grid { grid-template-columns: 1fr; }
       #contact { padding: 4rem 1rem 5rem; }
 
+    }
+
+    /* Hamburger-menu zodra de tabbladen niet meer op één regel passen */
+    @media (max-width: 1100px) {
       /* Hamburger menu */
       .nav-toggle { display: flex; }
 
@@ -564,8 +600,12 @@
         width: 100%;
       }
 
+      nav ul a.two-line { text-align: left; line-height: inherit; }
+      nav ul a.two-line small { display: inline; font-size: inherit; letter-spacing: inherit; opacity: 1; }
+
       nav ul a {
         display: block;
+        text-align: left;
         padding: 0.9rem 2rem;
         font-size: 0.85rem;
         border-top: 1px solid rgba(212,184,150,0.15);
@@ -590,6 +630,7 @@
     <li><a href="#ontstaan">Ontstaan</a></li>
     <li><a href="#familieopstellingen">Familieopstellingen</a></li>
     <li><a href="#jaargroep">Jaargroep</a></li>
+    <li><a href="#stembevrijding" class="two-line">Stembevrijding <small>door Anneke</small></a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -605,6 +646,7 @@
     <div class="actions">
       <a href="#jaargroep" class="btn">Bekijk de jaargroep 2026–2027</a>
       <a href="#familieopstellingen-aanmelden" class="btn">Bekijk familieopstellingen</a>
+      <a href="#stembevrijding" class="btn">Bekijk stembevrijding bij Anneke</a>
     </div>
   </div>
   <div class="hero-image">
@@ -789,6 +831,51 @@
   </div>
 </section>
 
+<!-- ─── Stembevrijding door Anneke ───────────────────────────────── -->
+<section id="stembevrijding">
+  <div class="container">
+    <p class="section-label">Stembevrijding door Anneke</p>
+    <h3 class="sub-heading">Wat is stembevrijding?</h3>
+
+    <p>Stembevrijding gaat over voelen en delen wat er in je is door middel van klank.</p>
+    <p style="margin-top:1rem">Het gaat over het welkom heten van alles wat er in je leeft. Alles wil gezien en gehoord worden: je vreugde en je verdriet, je kracht en je angst, je schaamte en je schuld enzovoort. Dit kan spannend zijn. We zijn soms zo gewend de ongemakkelijke gevoelens weg te stoppen of te onderdrukken.</p>
+    <p style="margin-top:1rem">Door ruimte te geven aan onze gevoelens kunnen ze &ldquo;oplossen&rdquo; en ontstaat er meer ruimte om te voelen wie we in wezen zijn.</p>
+    <p style="margin-top:1rem">Waarschijnlijk ga je je energieker voelen en ga je meer vreugde en vrijheid ervaren. Je voelt meer verbinding met jezelf &egrave;n met de ander.</p>
+
+    <h3 class="sub-heading" style="margin-top:3rem">Hoe gaat dat&hellip; stembevrijding?</h3>
+    <p>In een veilige omgeving maak je contact met jezelf; jouw lijf, jouw adem, jouw stem. Dit doen we zonder woorden; we vertragen, we zijn stil en laten van daaruit een klank ontstaan. Er hoeft niets opgehouden of mooier gemaakt te worden. Het gaat om puur, kwetsbaar contact, met jezelf &egrave;n de ander. Dat kan ruimte geven aan wie jij in wezen bent. Het kan zijn dat ik de piano gebruik als ondersteuning.</p>
+
+    <div class="jaargroep-box" style="margin-top:3rem">
+      <p class="eyebrow">Workshop Stembevrijding</p>
+      <h2>Alles in jou is zo welkom!</h2>
+      <p>Een ochtend stembevrijding met Anneke. Individuele sessies zijn mogelijk op de maandagochtend.</p>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <p class="label">Wanneer</p>
+          <p class="value">Vrijdagochtend 19 maart 2027</p>
+        </div>
+        <div class="detail-item">
+          <p class="label">Tijd</p>
+          <p class="value">10:00 &ndash; 11:30 uur<br><span style="font-size:0.88rem; opacity:0.75">Inloop vanaf 9:45</span></p>
+        </div>
+        <div class="detail-item">
+          <p class="label">Locatie</p>
+          <p class="value">Lonneker<br><span style="font-size:0.88rem; opacity:0.75">Sp&ouml;lminkkamp 45</span></p>
+        </div>
+        <div class="detail-item">
+          <p class="label">Kosten</p>
+          <p class="value">&euro; 17,50 per persoon<br><span style="font-size:0.88rem; opacity:0.75">Maximaal 6 deelnemers</span></p>
+        </div>
+      </div>
+
+      <p style="margin-bottom:1.75rem">Aanmelden of meer info via <a href="mailto:annekestembevrijding@gmail.com" style="color:var(--light)">annekestembevrijding@gmail.com</a> of bel met Anneke: 06&nbsp;10670954.</p>
+
+      <a href="mailto:annekestembevrijding@gmail.com" class="btn">Aanmelden via e-mail</a>
+    </div>
+  </div>
+</section>
+
 <!-- ─── Reviews ─────────────────────────────────────────────────── -->
 <section id="reviews">
   <div class="container-wide">
@@ -847,6 +934,10 @@
       <div class="contact-card">
         <p class="label">Familieopstellingen</p>
         <a class="email-link" href="mailto:elfrinkfamilieopstellingen@gmail.com">elfrinkfamilieopstellingen<wbr>@gmail.com</a>
+      </div>
+      <div class="contact-card wide">
+        <p class="label">Stembevrijding door Anneke</p>
+        <a class="email-link" href="mailto:annekestembevrijding@gmail.com">annekestembevrijding@gmail.com</a>
       </div>
     </div>
   </div>
